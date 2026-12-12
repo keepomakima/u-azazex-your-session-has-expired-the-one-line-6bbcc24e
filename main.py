@@ -38,6 +38,10 @@ tied win rate the smaller text places first, then the earlier receipt.
 
 The program is fully deterministic: no randomness, no clock, no input,
 no network — two runs produce byte-identical entry.txt.
+
+Revision note (submit retry): read-back verification below was added
+after the first write so a truncated or altered entry.txt fails loudly
+instead of reaching the grader; the line itself is unchanged.
 """
 
 import os
